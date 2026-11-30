@@ -1,5 +1,3 @@
-package lesson1;
-
 import java.util.Arrays;
 
 public class Main {
@@ -45,7 +43,7 @@ public class Main {
         System.out.println("\n--- 12 ---");
         multiplyLessThanSix();
 
-        System.out.println("\n--- 13 ----");
+        System.out.println("\n--- 13 ---");
         fillDiagonals(5);
 
         System.out.println("\n--- 14 ---");
@@ -163,8 +161,8 @@ public class Main {
     public static void fillDiagonals(int size) {
         int[][] matrix = new int[size][size];
         for (int i = 0; i < size; i++) {
-            matrix[i][i] = 1;
-
+            matrix[i][i] = 1;                // главная диагональ
+            matrix[i][size - 1 - i] = 1;     // побочная диагональ
         }
         for (int[] row : matrix) {
             System.out.println(Arrays.toString(row));
